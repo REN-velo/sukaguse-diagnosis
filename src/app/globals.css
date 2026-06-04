@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #201713;
+  --background: #fff8ea;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  color: var(--foreground);
+  background:
+    radial-gradient(circle at top left, rgba(255, 196, 87, 0.35), transparent 32rem),
+    radial-gradient(circle at bottom right, rgba(136, 209, 194, 0.28), transparent 28rem),
+    var(--background);
+  min-height: 100vh;
+}
+
+.hand-card {
+  border: 4px solid #201713;
+  box-shadow: 8px 8px 0 #201713;
+}
+
+button, a { -webkit-tap-highlight-color: transparent; }
